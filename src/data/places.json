@@ -1,0 +1,15 @@
+[
+  { "id": 1,  "name": "Amman",     "region": "Amman",   "rating": 4.5, "distanceFromAmmanKm": 0 },
+  { "id": 2,  "name": "Zarqa",     "region": "Zarqa",   "rating": 3.2, "distanceFromAmmanKm": 25 },
+  { "id": 3,  "name": "Salt",      "region": "Balqa",   "rating": 4.3, "distanceFromAmmanKm": 30 },
+  { "id": 4,  "name": "Madaba",    "region": "Madaba",  "rating": 4.4, "distanceFromAmmanKm": 33 },
+  { "id": 5,  "name": "Dead Sea",  "region": "Balqa",   "rating": 4.6, "distanceFromAmmanKm": 60 },
+  { "id": 6,  "name": "Jerash",    "region": "Jerash",  "rating": 4.7, "distanceFromAmmanKm": 48 },
+  { "id": 7,  "name": "Ajloun",    "region": "Ajloun",  "rating": 4.2, "distanceFromAmmanKm": 75 },
+  { "id": 8,  "name": "Irbid",     "region": "Irbid",   "rating": 3.9, "distanceFromAmmanKm": 85 },
+  { "id": 9,  "name": "Karak",     "region": "Karak",   "rating": 4.3, "distanceFromAmmanKm": 125 },
+  { "id": 10, "name": "Tafilah",   "region": "Tafilah", "rating": 3.8, "distanceFromAmmanKm": 180 },
+  { "id": 11, "name": "Petra",     "region": "Maan",    "rating": 4.9, "distanceFromAmmanKm": 235 },
+  { "id": 12, "name": "Wadi Rum",  "region": "Aqaba",   "rating": 4.8, "distanceFromAmmanKm": 320 },
+  { "id": 13, "name": "Aqaba",     "region": "Aqaba",   "rating": 4.4, "distanceFromAmmanKm": 330 }
+]

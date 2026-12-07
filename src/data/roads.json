@@ -1,0 +1,21 @@
+[
+  { "from": 1,  "to": 2,  "distanceKm": 25 },
+  { "from": 1,  "to": 3,  "distanceKm": 30 },
+  { "from": 1,  "to": 4,  "distanceKm": 33 },
+  { "from": 1,  "to": 6,  "distanceKm": 48 },
+  { "from": 1,  "to": 9,  "distanceKm": 125 },
+  { "from": 1,  "to": 11, "distanceKm": 235 },
+  { "from": 1,  "to": 13, "distanceKm": 330 },
+  { "from": 3,  "to": 5,  "distanceKm": 30 },
+  { "from": 4,  "to": 5,  "distanceKm": 38 },
+  { "from": 4,  "to": 9,  "distanceKm": 90 },
+  { "from": 9,  "to": 10, "distanceKm": 65 },
+  { "from": 10, "to": 11, "distanceKm": 85 },
+  { "from": 2,  "to": 6,  "distanceKm": 50 },
+  { "from": 6,  "to": 7,  "distanceKm": 30 },
+  { "from": 6,  "to": 8,  "distanceKm": 55 },
+  { "from": 7,  "to": 8,  "distanceKm": 40 },
+  { "from": 11, "to": 12, "distanceKm": 110 },
+  { "from": 12, "to": 13, "distanceKm": 60 },
+  { "from": 11, "to": 13, "distanceKm": 125 }
+]
